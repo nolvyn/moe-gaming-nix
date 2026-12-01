@@ -16,9 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - uses: DeterminateSystems/nix-installer-action@v22
-
-      - uses: DeterminateSystems/magic-nix-cache-action@v13
+      - uses: cachix/install-nix-action@v31
 
       - name: Get latest stable version
         id: get-version
